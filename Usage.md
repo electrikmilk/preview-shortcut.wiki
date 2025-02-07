@@ -14,8 +14,8 @@ const preview = new ShortcutPreview({
     name? : string // Title of the Shortcut
     url? : string // URL to plist or JSON Shortcut data
     data? : object // plist as JSON data
-    header? : boolean // default: true
-    meta? : boolean // default: true
+    header? : boolean // Whether to show header with icon and title, default: true.
+    meta? : boolean // Whether to show Shortcut meta data like accepted input types, etc. default: true
     framework7 : Framework7 // Optional: provide your own Framework7 instance if needed
 });
 ```
