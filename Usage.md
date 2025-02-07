@@ -11,8 +11,8 @@ Place an HTML tag with the ID `shortcut-preview` where you'd like the preview to
 ```typescript
 const preview = new ShortcutPreview({
     selector? : string // default: "#shortcut-preview"
-    name? : string
-    url? : string
+    name? : string // Title of the Shortcut
+    url? : string // URL to plist or JSON Shortcut data
     data? : object // plist as JSON data
     header? : boolean // default: true
     meta? : boolean // default: true
