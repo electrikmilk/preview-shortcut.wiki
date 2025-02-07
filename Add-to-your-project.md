@@ -12,9 +12,16 @@ npm i preview-shortcut
 yarn add preview-shortcut
 ```
 
-## Import
+### Import
 
-### CDN
+```javascript
+import 'preview-shortcut/css';
+import {ShortcutPreview} from 'preview-shortcut';
+```
+
+**_OR_**
+
+## CDN
 
 ```javascript
 import {ShortcutPreview} from 'https://cdn.jsdelivr.net/npm/preview-shortcut';
