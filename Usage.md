@@ -1,16 +1,14 @@
 ### HTML
 
-```html
 
+
+```html
 <div id="shortcut-preview"></div>
 ```
 
 ### Load a Shortcut
 
 ```typescript
-import 'preview-shortcut/css';
-import {ShortcutPreview} from 'preview-shortcut';
-
 const preview = new ShortcutPreview({
     selector? : string // default: #shortcut-preview
     name? : string
