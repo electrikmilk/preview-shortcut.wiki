@@ -16,6 +16,6 @@ const preview = new ShortcutPreview({
     data? : object // plist as JSON data
     header? : boolean // default: true
     meta? : boolean // default: true
-    framework7 : Framework7 // Provide your own Framework7 instance if you also use it, defaults to internal instance
+    framework7 : Framework7 // Optional: provide your own Framework7 instance if needed
 });
 ```
