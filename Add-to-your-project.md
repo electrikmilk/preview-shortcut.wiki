@@ -23,5 +23,5 @@ import {ShortcutPreview} from 'https://cdn.jsdelivr.net/npm/preview-shortcut';
 In your CSS file:
 
 ```css
-@import "https://cdn.jsdelivr.net/npm/preview-shortcut@1.1.6/dist/style.css"
+@import "https://cdn.jsdelivr.net/npm/preview-shortcut/dist/style.css"
 ```
