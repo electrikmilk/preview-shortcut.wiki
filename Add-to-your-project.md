@@ -1,6 +1,6 @@
 ## Install
 
-### NPM:
+### NPM
 
 ```console
 npm i preview-shortcut
