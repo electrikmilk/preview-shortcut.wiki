@@ -20,6 +20,8 @@ const preview = new ShortcutPreview({
 });
 ```
 
+You may toggle these properties if you run one of the load methods below afterwards.
+
 ### Load Shortcut
 
 ```javascript
