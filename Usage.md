@@ -1,13 +1,17 @@
 ### Basic Preview
 
-Place an HTML tag with the ID `shortcut-preview` where you'd like the preview to render. You can provide another selector if you'd like in the next step.
+Place an HTML tag with the ID `shortcut-preview` where you'd like the preview to render and instantiate the class with some JSON data or plist string or binary as an `ArrayBuffer`.
 
 ```html
 <div id="shortcut-preview"></div>
 ```
 
 ```javascript
-const preview = new ShortcutPreview()
+const preview = new ShortcutPreview({
+    data: {},
+    // or…
+    url: "",
+});
 ```
 
 ### Create Shortcut Preview
