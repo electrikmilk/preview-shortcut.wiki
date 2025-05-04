@@ -19,3 +19,19 @@ const preview = new ShortcutPreview({
     framework7 : Framework7 // Optional: provide your own Framework7 instance if needed
 });
 ```
+
+### Load Shortcut
+
+```javascript
+const preview = new ShortcutPreview(…);
+
+preview.load(data);
+```
+
+### Load by URL
+
+```javascript
+const preview = new ShortcutPreview(…);
+
+preview.loadURL(url: string)
+```
