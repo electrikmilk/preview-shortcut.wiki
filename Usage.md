@@ -24,7 +24,7 @@ const preview = new ShortcutPreview({
 | `meta`       | `boolean`             | `meta`                | Show inputs and outputs, details and setup.                                        |
 | `selector`   | `string`              | `”#shortcut-preview”` | Set custom HTML selector to render the preview to.                                 |
 | `name`       | `string`              | `”Shortcut”`          | Set display name of Shortcut. Only applies if `header` is `true`.                  |
-| `framework7` | `Framework7` instance |                       | Optional: provide your own Framework7 instance if needed                           |
+| `framework7` | `Framework7` instance |                       | Provide your Framework7 instance if your application uses it.                           |
 
 ```typescript
 const preview = new ShortcutPreview({
