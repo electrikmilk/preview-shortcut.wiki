@@ -16,15 +16,25 @@ const preview = new ShortcutPreview({
 
 ### Create Shortcut Preview
 
+| Option       | Type                  | Default               | Description                                                                        |
+|--------------|-----------------------|-----------------------|------------------------------------------------------------------------------------|
+| `data`       | `object \| string`    |                       | Accepts object, property list (plist) string, or plist binary as an `ArrayBuffer`. |
+| `url`        | `string`              |                       | Accepts URL to JSON or plist file.                                                 |
+| `header`     | `boolean`             | `true`                | Show header containing icon and name.                                              |
+| `meta`       | `boolean`             | `meta`                | Show inputs and outputs, details and setup.                                        |
+| `selector`   | `string`              | `”#shortcut-preview”` | Set custom HTML selector to render the preview to.                                 |
+| `name`       | `string`              | `”Shortcut”`          | Set display name of Shortcut. Only applies if `header` is `true`.                  |
+| `framework7` | `Framework7` instance |                       | Optional: provide your own Framework7 instance if needed                           |
+
 ```typescript
 const preview = new ShortcutPreview({
-    selector? : string // default: "#shortcut-preview"
-    name? : string // Title of the Shortcut
-    url? : string // URL to plist or JSON Shortcut data
-    data? : object // plist as JSON data
-    header? : boolean // Whether to show header with icon and title, default: true.
-    meta? : boolean // Whether to show Shortcut meta data like accepted input types, etc. default: true
-    framework7 : Framework7 // Optional: provide your own Framework7 instance if needed
+    selector? : string
+    name? : string
+    url? : string
+    data? : object
+    header? : boolean
+    meta? : boolean
+    framework7 : Framework7
 });
 ```
 
