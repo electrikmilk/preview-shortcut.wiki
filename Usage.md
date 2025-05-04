@@ -1,6 +1,6 @@
 ### Basic Preview
 
-Place an HTML tag with the ID `shortcut-preview` where you'd like the preview to render and instantiate the class with some JSON data or plist string or binary as an `ArrayBuffer`.
+Place an HTML tag with the ID `shortcut-preview` where you'd like the preview to render and instantiate the class with some JSON data or plist string or binary as an `ArrayBuffer`. You can also provide a URL to a JSON or plist file.
 
 ```html
 <div id="shortcut-preview"></div>
