@@ -1,9 +1,13 @@
-### HTML
+### Basic Preview
 
 Place an HTML tag with the ID `shortcut-preview` where you'd like the preview to render. You can provide another selector if you'd like in the next step.
 
 ```html
 <div id="shortcut-preview"></div>
+```
+
+```javascript
+const preview = new ShortcutPreview()
 ```
 
 ### Create Shortcut Preview
