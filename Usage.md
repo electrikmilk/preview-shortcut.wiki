@@ -6,7 +6,7 @@ Place an HTML tag with the ID `shortcut-preview` where you'd like the preview to
 <div id="shortcut-preview"></div>
 ```
 
-### Load a Shortcut
+### Create Shortcut Preview
 
 ```typescript
 const preview = new ShortcutPreview({
